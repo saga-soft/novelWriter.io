@@ -8,18 +8,19 @@ Releases
    :caption: Latest Release
    :hidden:
 
-   release_26_2
+   release_26_3
 
 .. toctree::
    :caption: Next Release
    :hidden:
 
-   release_26_3
+   release_27_1
 
 .. toctree::
    :caption: Previous Releases
    :hidden:
 
+   release_26_2
    release_26_1
    release_2_8
    release_2_7
@@ -52,11 +53,16 @@ Release History
      - Latest Patch
      - Patch Date
      - Status
+   * - :ref:`main_release_26_3`
+     - 2026-11-30
+     - N/A
+     - N/A
+     - Latest Release: :ref:`Download <main_download>`
    * - :ref:`main_release_26_2`
      - 2026-09-05
      - 2026.2.3
      - 2026-11-14
-     - Latest Release: :ref:`Download <main_download>`
+     - Past Release: `Download <https://github.com/saga-soft/novelWriter/releases/tag/v26.2.3>`__
    * - :ref:`main_release_26_1`
      - 2026-04-26
      - 2026.1.2

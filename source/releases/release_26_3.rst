@@ -1,10 +1,11 @@
+.. _main_release_latest:
 .. _main_release_26_3:
 
-***********************
-Pre-Release 2026.3 RC 1
-***********************
+**************
+Release 2026.3
+**************
 
-| **Release Date:** 15 November, 2026
+| **Release Date:** 30 November, 2026
 
 
 Release Notes
@@ -15,13 +16,6 @@ languages. The text editor gains simple lists, text alignment buttons, and prope
 The auto-replace feature has been rewritten, and now warns you about undefined keys in your manuscript. There are also
 new page layout options for book printing, more Focus Mode settings, unified editor and viewer footers, better handling
 of copied projects and backups, and a refreshed set of icon themes.
-
-.. attention::
-
-   This is a release candidate of the next release version, and is intended for testing purposes. Please be careful
-   when using this version on live writing projects, and make sure you take frequent backups.
-
-   You can follow the development progress on the `26.3 Milestone <https://github.com/saga-soft/novelWriter/milestone/123>`__.
 
 
 The New Story View
@@ -148,8 +142,11 @@ User Interface
 --------------
 
 The icon themes have been refreshed. The FontAwesome theme has been replaced by Microsoft's Fluent UI icons, available
-in both regular and filled styles, and the Lucide icons have been updated and resized to match the Material icons. The
-Remix Icons theme has been removed, as its licence changed and is no longer compatible with novelWriter.
+in both regular and filled styles, and Fluent UI Regular is now the default icon theme. The Lucide icons have been
+updated and resized to match the Material icons. The Remix Icons theme has been removed, as its licence changed and is
+no longer compatible with novelWriter.
+
+Two new colour themes, Gruvbox Light and Gruvbox Dark, have been added, based on the popular Gruvbox colour scheme.
 
 The project tree can now be hidden, giving the editor and viewer the full width of the window. This is useful when you
 want to edit one document while referring to another. To hide the tree, click the sidebar button for the tree view that
@@ -179,9 +176,17 @@ Other Changes
   This is useful on Windows if you keep your project under version control with tools like Git, or sync it across
   different operating systems.
 * Urdu is now available as a project language in **Project Settings**.
+* Documents created from a template now also copy the template's status or importance label.
+* The Templates, Archive and Trash root folders no longer have a status label. Previously, the label on the Trash folder
+  could not be changed or cleared.
+* Fixed a crash in the **Project Search** tool when searching with an invalid regular expression. The search text is now
+  shown in the error colour instead, as in the editor search.
+* Fixed a bug in the project tree where dragging an item downwards would sometimes drop it one position too far.
+* A Ukrainian translation has been added, and the Norwegian, Japanese, German, French, Italian and Polish translations
+  have been updated.
 
 
 Download Links
 ==============
 
-.. include:: ../generated/download_pre_release.rst
+.. include:: ../generated/download_release.rst
