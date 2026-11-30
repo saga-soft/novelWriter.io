@@ -95,7 +95,7 @@ Project Outline
 
 **More Info from the Documentation**
 
-| :octicon:`book` :ref:`docs_ui_main_outline`
+| :octicon:`book` :ref:`docs_ui_story_view`
 
 
 Build & Export
