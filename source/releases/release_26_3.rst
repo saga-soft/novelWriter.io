@@ -12,10 +12,10 @@ Release Notes
 =============
 
 This release replaces the old Outline panel with a brand new Story View, and adds basic support for right-to-left
-languages. The text editor gains simple lists, text alignment buttons, and proper Markdown links including file links.
-The auto-replace feature has been rewritten, and now warns you about undefined keys in your manuscript. There are also
-new page layout options for book printing, more Focus Mode settings, unified editor and viewer footers, better handling
-of copied projects and backups, and a refreshed set of icon themes.
+languages. The text editor now supports simple lists, text alignment buttons, and proper Markdown links including file
+links. The auto-replace feature has been rewritten, and now warns you about undefined keys in your manuscript. There are
+also new page layout options for book printing, more Focus Mode settings, unified editor and viewer footers, better
+handling of copied projects and backups, and a refreshed set of icon themes.
 
 
 The New Story View
@@ -26,13 +26,13 @@ The New Story View
    :align: right
 
 The Outline panel has been redesigned from scratch as the new **Story View** panel. The plan is to add several different
-views of your story here over time, and the first one is an outline table. Synopsis text now wraps over multiple lines,
-so you can read up to 10 lines of the synopsis of several scenes and chapters side by side.
+views of your story here over time, and the first one is an outline table. This is a direct replacement for the old
+view and incorporates several requested features like multi-line synopsis text.
 
-Each entry also shows how far into the story it lands, as a percentage of either the current word count or your project
-word goal, whichever is larger. This makes it easy to see at a glance where key scenes fall and keep an eye on the
-pacing of your novel, even before your first draft is finished. This part of the **Story View** replaces the old **Novel
-Details** tool, which has been removed.
+Optionally, each entry can show how far into the story it lands, as a percentage of either the current word count or
+your project word goal, whichever is larger. This makes it easy to see at a glance where key scenes fall and keep an eye
+on the pacing of your novel, even before your first draft is finished. This part of the **Story View** replaces the old
+**Novel Details** tool, which has been removed.
 
 Comments and references can be shown as compact icons instead of text labels, with the full label in a tooltip.
 Point-of-view and focus characters have their own dedicated icons, so they stand out from other characters. You can also
@@ -48,17 +48,17 @@ type, you can choose to show them as separate entries or join them into a single
 Right-to-Left Support
 ---------------------
 
-novelWriter now has basic support for writing in right-to-left languages, such as Arabic, Hebrew, Persian, and Urdu. A
-new setting in **Project Settings** enables laying out your text right-to-left. The user interface follows the direction
-of the selected translation, but you can also force a right-to-left interface in **Preferences**. In a right-to-left
-interface, toolbars, menus, panels, and icons are mirrored.
+novelWriter now has basic support for writing in right-to-left languages. A new setting in **Project Settings** enables
+laying out your text right-to-left. The user interface follows the direction of the selected translation although there
+are currently no right-to-left translations available, but you can force a right-to-left interface in **Preferences**.
 
 In the editor, each paragraph is laid out in its own direction, so paragraphs in a left-to-right language mixed into
 your text still display correctly. The viewer, manuscript preview, and all export formats follow the direction of the
 project. Right-to-left books are bound on the right, and EPUB pages turn from right to left.
 
 Since this is a first implementation, feedback from people writing in right-to-left languages is especially welcome,
-in particular on how manuscripts look when opened in LibreOffice and Word.
+in particular on how manuscripts look when opened in LibreOffice and Word. Contributions of translations are as always
+also very welcome.
 
 
 Improved Auto-Replace
