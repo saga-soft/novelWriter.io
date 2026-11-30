@@ -4,11 +4,11 @@
 Documentation
 *************
 
-| **Release Version:** 26.2
-| **Release Date:** Saturday, 5 September 2026
-| **Docs Updated:** Saturday, 5 September 2026
+| **Release Version:** 26.3
+| **Release Date:** Monday, 30 November 2026
+| **Docs Updated:** Monday, 30 November 2026
 
-**PDF:** :download:`novelWriter-26.2.pdf <../more/novelWriter-26.2.pdf>` [ :ref:`Other Versions <more_docs>` ]
+**PDF:** :download:`novelWriter-26.3.pdf <../more/novelWriter-26.3.pdf>` [ :ref:`Other Versions <more_docs>` ]
 
 novelWriter is an open source plain text editor designed for writing novels assembled from
 individual text documents. It uses a minimal formatting syntax inspired by Markdown, and adds a
@@ -60,6 +60,7 @@ storage for robustness.
    :hidden:
 
    user_interface/main_window
+   user_interface/story_view
    user_interface/projects
    user_interface/editor_viewer
    user_interface/split_and_merge
