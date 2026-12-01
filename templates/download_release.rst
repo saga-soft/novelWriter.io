@@ -93,8 +93,7 @@ DMG Image
 
    This is a DMG image for MacOS on Apple Silicon (aarch64). It requires MacOS 15.0 (Sequoia) or newer.
 
-   :octicon:`download` `{macarm_name} <{macarm_url}>`__ [{macarm_size}]
-   :bdg-link-primary-line:`Checksum File <{macarm_shasumfile}>`
+   {macarm_release_link}
 
    See :ref:`main_install_mac` for more details.
 

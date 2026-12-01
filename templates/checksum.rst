@@ -6,7 +6,7 @@ Checksum files are released alongside the packages. These files can be used to v
 * **Linux AppImage:** :octicon:`download` `Checksum File <{appimage_shasumfile}>`__
 * **Linux Flatpak:** :octicon:`download` `Checksum File <{flatpak_shasumfile}>`__
 * **Windows Installer:** :octicon:`download` `Checksum File <{winexe_shasumfile}>`__
-* **MacOS DMG Image (Apple Silicon):** :octicon:`download` `Checksum File <{macarm_shasumfile}>`__
+* **MacOS DMG Image (Apple Silicon):** {macarm_checksum_link}
 
 .. rubric:: Verify the Checksum
 
@@ -38,4 +38,4 @@ Checksum files are released alongside the packages. These files can be used to v
 
       .. code-block:: bash
 
-         shasum -c {macarm_name}.sha256
+         shasum -c {macarm_checksum_name}.sha256

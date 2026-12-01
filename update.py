@@ -12,6 +12,7 @@ from datetime import datetime
 from pathlib import Path
 
 from tools import AssetType, Documentation, DownloadAssets
+from tools.assets import Asset
 
 CLOUDSMITH_URL = "https://broadcasts.cloudsmith.com/saga-soft"
 
@@ -82,6 +83,27 @@ def writeReleaseInfo(version: str, force: bool, info: dict[str, str | dict[str, 
         encoding="utf-8",
     )
     return
+
+
+def macFragments(asset: Asset, version: str) -> dict[str, str]:
+    """Build the MacOS template fragments, with placeholders if the DMG isn't ready yet."""
+    if asset.assetUrl:
+        return {
+            "macarm_main_link": f":octicon:`download` `DMG (Apple Silicon) <{asset.assetUrl}>`__",
+            "macarm_release_link": (
+                f":octicon:`download` `{asset.assetName} <{asset.assetUrl}>`__ [{asset.assetSizeString}]\n"
+                f"   :bdg-link-primary-line:`Checksum File <{asset.assetShaSumUrl}>`"
+            ),
+            "macarm_checksum_link": f":octicon:`download` `Checksum File <{asset.assetShaSumUrl}>`__",
+            "macarm_checksum_name": asset.assetName,
+        }
+    print("WARNING: No MacOS DMG found for this release, using placeholders")
+    return {
+        "macarm_main_link": ":octicon:`clock` DMG coming soon",
+        "macarm_release_link": "*The DMG image for this release is not available yet. Please check back later.*",
+        "macarm_checksum_link": "*Not available yet*",
+        "macarm_checksum_name": f"novelwriter-{version}-aarch64.dmg",
+    }
 
 
 def processReleaseNotes(text):
@@ -217,6 +239,7 @@ def pullRelease(args):
     aWinExe = assets.getAsset(AssetType.WINDOWS_EXE)
     aMacAMD = assets.getAsset(AssetType.MAC_DMG_INTEL)
     aMacARM = assets.getAsset(AssetType.MAC_DMG_ARM)
+    macData = macFragments(aMacARM, shortVersion)
 
     if isPreRelease:
         # Updating Pre-Release Info
@@ -251,6 +274,7 @@ def pullRelease(args):
                 "macarm_url": aMacARM.assetUrl,
                 "macarm_size": aMacARM.assetSizeString,
                 "macarm_shasumfile": aMacARM.assetShaSumUrl,
+                **macData,
                 "short_version": shortVersion,
                 "zip_url": zipBall,
                 "tar_url": tarBall,
@@ -271,6 +295,7 @@ def pullRelease(args):
                 "macx86_shasumfile": aMacAMD.assetShaSumUrl,
                 "macarm_name": aMacARM.assetName,
                 "macarm_shasumfile": aMacARM.assetShaSumUrl,
+                **macData,
             },
         )
 
@@ -308,6 +333,7 @@ def pullRelease(args):
                 "winexe_download": aWinExe.assetUrl,
                 "macx86_download": aMacAMD.assetUrl,
                 "macarm_download": aMacARM.assetUrl,
+                **macData,
             },
         )
 
@@ -325,6 +351,7 @@ def pullRelease(args):
                 "macx86_shasumfile": aMacAMD.assetShaSumUrl,
                 "macarm_name": aMacARM.assetName,
                 "macarm_shasumfile": aMacARM.assetShaSumUrl,
+                **macData,
             },
         )
 
@@ -359,6 +386,7 @@ def pullRelease(args):
                 "macarm_url": aMacARM.assetUrl,
                 "macarm_size": aMacARM.assetSizeString,
                 "macarm_shasumfile": aMacARM.assetShaSumUrl,
+                **macData,
                 "short_version": shortVersion,
                 "zip_url": zipBall,
                 "tar_url": tarBall,

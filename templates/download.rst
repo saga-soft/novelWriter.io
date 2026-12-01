@@ -81,7 +81,7 @@ Latest Release
             :padding: 0 0 2 0
 
             | **Download**
-            | :octicon:`download` `DMG (Apple Silicon) <{macarm_download}>`__
+            | {macarm_main_link}
             | :octicon:`light-bulb` :ref:`Installation Help <main_install_mac>`
 
          .. grid-item::
