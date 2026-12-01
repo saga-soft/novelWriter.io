@@ -13,7 +13,7 @@
         "flatpak": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-linux.flatpak",
         "winexe": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-amd64-setup.exe",
         "macx86": "",
-        "macarm": "",
+        "macarm": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-aarch64.dmg",
         "zipball": "https://api.github.com/repos/saga-soft/novelWriter/zipball/v26.3",
         "tarball": "https://api.github.com/repos/saga-soft/novelWriter/tarball/v26.3"
       }

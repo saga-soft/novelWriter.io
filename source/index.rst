@@ -59,28 +59,6 @@ novelWriter
 | \* Code signing on Windows is sponsored by `SignPath.io`_, certificate by the `SignPath Foundation`_. See the :ref:`main_install_signing`.
 | \*\* Free package repository hosting is graciously provided by Cloudsmith_.
 
-.. grid:: 2
-   :margin: 0
-   :padding: 0
-   :gutter: 0
-
-   .. grid-item::
-      :columns: 1
-      :padding: 0 0 0 3
-
-      .. image:: /images/macos.svg
-         :class: dark-light
-
-   .. grid-item::
-      :columns: 11
-      :margin: 0
-      :padding: 0 0 2 2
-
-      | **Note that as of release 2026.1, MacOS DMGs have been discontinued.**
-      | *We are working to bring back the DMG releases soon. Stay tuned!*
-      | The only current method of running novelWriter on MacOS is to set up a Python environment and install the
-        ``novelwriter`` package. See :ref:`main_install_pypi` for additional details.
-
 
 Other Install Options
 ---------------------

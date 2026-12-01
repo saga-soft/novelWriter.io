@@ -7,29 +7,19 @@ Installing on MacOS
 .. _GitHub: https://github.com/saga-soft/novelWriter
 .. _Releases: https://github.com/saga-soft/novelWriter/releases
 
-.. attention::
+.. note::
 
-  The DMG releases for MacOS are no longer provided. These instructions are still valid for older
-   releases. For recent releases, the only install option on MacOS is by installing the Python
-   package. See :ref:`main_install_pypi` for more details.
+   The DMG image requires MacOS 15.0 (Sequoia) or newer, and is currently only available for Macs
+   with Apple Silicon (M1 or newer). On older MacOS versions or on Intel Macs, you can install the
+   Python package instead. See :ref:`main_install_pypi` for more details.
 
 You can install novelWriter with both its Python and library dependencies embedded using the DMG
 application image file from :ref:`main_download`, or from the Releases_ page on GitHub_.
 Installing it should be straightforward.
 
-* Download the DMG file and open it. Then drag the novelWriter icon to the :guilabel:`Applications`
-  folder on the right. This will install it into your :guilabel:`Applications`.
-* The first time you try to launch it, it will say that the bundle cannot be verified, simply press
-  the :guilabel:`Open` button to add an exception.
-* If you are not presented with an :guilabel:`Open` button in the dialog, launch the application
-  again by right clicking on the application in Finder and selecting :guilabel:`Open` from the
-  context menu.
+* Download the DMG file and open it.
+* Drag the novelWriter icon to the :guilabel:`Applications` folder on the right. This will install
+  it into your :guilabel:`Applications`.
 
-The context menu can also be accessed by option-clicking if you have a one button mouse. This is
-done by holding down the option key on your keyboard and clicking on the application in Finder.
-
-.. note::
-
-   The novelWriter DMG is not signed because Apple doesn't currently provide a way for non-profit
-   open source projects to properly sign their installers. The novelWriter project doesn't have the
-   funding to pay for a commercial software signing certificate.
+The novelWriter app is signed and notarised. The first time you launch it, MacOS may ask you to
+confirm that you want to open an app downloaded from the internet.

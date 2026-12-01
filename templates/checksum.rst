@@ -6,6 +6,7 @@ Checksum files are released alongside the packages. These files can be used to v
 * **Linux AppImage:** :octicon:`download` `Checksum File <{appimage_shasumfile}>`__
 * **Linux Flatpak:** :octicon:`download` `Checksum File <{flatpak_shasumfile}>`__
 * **Windows Installer:** :octicon:`download` `Checksum File <{winexe_shasumfile}>`__
+* **MacOS DMG Image (Apple Silicon):** :octicon:`download` `Checksum File <{macarm_shasumfile}>`__
 
 .. rubric:: Verify the Checksum
 
@@ -29,3 +30,12 @@ Checksum files are released alongside the packages. These files can be used to v
       .. code-block:: powershell
 
          Get-FileHash -Algorithm SHA256 {winexe_name} | Format-List
+
+   .. tab-item:: MacOS
+
+      | :octicon:`chevron-right` Download the corresponding Checksum File to the same location
+      | :octicon:`chevron-right` Run the command below in a terminal window in the same folder
+
+      .. code-block:: bash
+
+         shasum -c {macarm_name}.sha256

@@ -21,6 +21,9 @@
 .. |windows10-logo| image:: ../images/windows10.svg
    :class: dark-light custom-inline-image-title
 
+.. |macos-logo| image:: ../images/macos.svg
+   :class: dark-light custom-inline-image-title
+
 .. |package-logo| image:: ../images/package.png
    :class: dark-light custom-inline-image-title
 
@@ -80,6 +83,22 @@ Setup Installer
    Free code signing is provided by `SignPath.io`_, certificate by `SignPath Foundation`_.
 
 
+MacOS |macos-logo|
+------------------
+
+DMG Image
+^^^^^^^^^
+
+.. card::
+
+   This is a DMG image for MacOS on Apple Silicon (aarch64). It requires MacOS 15.0 (Sequoia) or newer.
+
+   :octicon:`download` `novelwriter-26.3-aarch64.dmg <https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-aarch64.dmg>`__ [35.6 MB]
+   :bdg-link-primary-line:`Checksum File <https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-aarch64.dmg.sha256>`
+
+   See :ref:`main_install_mac` for more details.
+
+
 Other Packages |package-logo|
 -----------------------------
 
@@ -108,12 +127,3 @@ Source Code
    | :octicon:`download` `novelWriter-26.3.tar.gz <https://api.github.com/repos/saga-soft/novelWriter/tarball/v26.3>`__
 
    See also the `novelWriter Repository`_.
-
-.. note::
-
-   For the time being, the MacOS releases have been discontinued. There is currently no one available to maintain these
-   releases. This is an open source project, and it depends on volunteers and contributors to run.
-   See `this discussion <https://github.com/saga-soft/novelWriter/discussions/2618>`__ for more details.
-
-   If you own a Mac and have a Python environment set up, you can still install the Python package of novelWriter and
-   run the latest release. See :ref:`main_install_pypi` for more details.
