@@ -69,8 +69,8 @@ Alternative Novel Overview
 | :octicon:`book` :ref:`docs_usage_headings`
 
 
-Project Outline
-===============
+Project Story View
+==================
 
 .. grid:: 2
    :margin: 4 4 0 0
@@ -80,11 +80,11 @@ Project Outline
    .. grid-item::
       :padding: 1 0 0 3
 
-      The **Outline View** gives you a complete overview of the structure of your novel in terms of
+      The **Story View** gives you a complete overview of the structure of your novel in terms of
       your chapters and scenes.
 
-      It also shows you all the associated meta data and cross-references in columns. A default set
-      of columns are visible, but you can add more from the configuration button in the toolbar.
+      It can also shows you all the associated meta data and cross-references. A default set of
+      columns are visible, but you can edit the view from the configuration button in the toolbar.
 
    .. grid-item::
       :padding: 0 0 3 0
