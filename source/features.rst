@@ -129,8 +129,8 @@ Build & Export
 | :octicon:`book` :ref:`docs_ui_manuscript`
 
 
-Dark Theme & Syntax
-===================
+Dark Colour Theme
+=================
 
 .. grid:: 2
    :margin: 4 4 0 0
@@ -140,12 +140,12 @@ Dark Theme & Syntax
    .. grid-item::
       :padding: 1 0 0 3
 
-      novelWriter comes with a number of colour themes. You also have several icon themes and icon
-      styles to choose from. The icon colours are matched to the colour theme.
+      novelWriter comes with a large number of colour themes. You also have several icon themes and
+      icon styles to choose from. The icon colours are matched to the colour theme.
 
-      In addition, you can choose from a number of light and dark document "syntax" themes for the
-      text editor and viewer. These are chosen separately from the GUI theme as there are a lot
-      more of them.
+      The themes also provide syntax highlighting in the text editor panel, and you can choose in
+      **Preferences** how much to highlight. Switching between light and dark theme is done via
+      the side bar, and can be set to follow you operating system's settings.
 
    .. grid-item::
       :padding: 0 0 3 0
